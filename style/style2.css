@@ -1,0 +1,473 @@
+
+/* General Settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f5f7;
+    color: #172b3a;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    background-color: #172b3a;
+    padding: 18px 5%;
+    display: flex;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    width: 25%;
+}
+
+.logo span {
+    color: #e5b96c;
+}
+
+.navbar nav {
+    width: 55%;
+    display: flex;
+    padding-top: 5px;
+}
+
+.navbar nav a {
+    color: white;
+    margin: 0 15px;
+}
+
+.nav-btn {
+    background-color: #e5b96c;
+    color: #172b3a;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+
+/* Hero Section */
+
+.hero {
+    width: 100%;
+    padding: 60px 5%;
+    background-color: #e9edf0;
+    display: flex;
+}
+
+.hero-content {
+    width: 50%;
+    padding: 20px;
+}
+
+.tag {
+    color: #a77b35;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #172b3a;
+}
+
+.hero h1 span {
+    color: #b88b43;
+}
+
+.hero-content p {
+    color: #596875;
+    line-height: 1.7;
+}
+
+.hero-buttons {
+    display: flex;
+    margin-top: 25px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 13px 20px;
+    margin-right: 12px;
+    border-radius: 8px;
+}
+
+.primary-btn {
+    background-color: #172b3a;
+    color: white;
+}
+
+.secondary-btn {
+    background-color: white;
+    color: #172b3a;
+    border: 1px solid #172b3a;
+}
+
+.hero-image {
+    width: 50%;
+    padding: 15px;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+
+/* Section Headings */
+
+.section {
+    width: 100%;
+    padding: 55px 5%;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading span {
+    color: #a77b35;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    color: #172b3a;
+    font-size: 28px;
+}
+
+.section-heading p {
+    color: #596875;
+}
+
+
+/* Features Section */
+
+.features {
+    background-color: white;
+}
+
+.features-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    width: 30%;
+    padding: 22px;
+    margin: 1.5%;
+    background-color: #f4f5f7;
+    border: 1px solid #e1e3e6;
+    border-radius: 12px;
+}
+
+.feature-icon {
+    width: 55px;
+    background-color: #f3e8d4;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 22px;
+}
+
+.feature-card span {
+    color: #a77b35;
+}
+
+.feature-card h3 {
+    color: #172b3a;
+}
+
+.feature-card p {
+    color: #596875;
+    line-height: 1.6;
+}
+
+
+/* Reviews Section */
+
+.reviews {
+    background-color: #e9edf0;
+}
+
+.reviews-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.review-card {
+    width: 47%;
+    padding: 22px;
+    margin: 1.5%;
+    background-color: white;
+    border: 1px solid #e1e3e6;
+    border-radius: 12px;
+}
+
+.customer {
+    display: flex;
+}
+
+.customer img {
+    width: 55px;
+    height: 55px;
+    margin-right: 15px;
+    border-radius: 50%;
+}
+
+.customer span {
+    color: #a77b35;
+}
+
+.stars {
+    color: #d5a64f;
+    margin-top: 15px;
+}
+
+.review-card p {
+    color: #596875;
+    line-height: 1.6;
+}
+
+
+/* Related Products */
+
+.products {
+    background-color: white;
+}
+
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    width: 23%;
+    padding: 15px;
+    margin: 1%;
+    background-color: #f4f5f7;
+    border: 1px solid #e1e3e6;
+    border-radius: 12px;
+}
+
+.product-image {
+    width: 100%;
+    height: 180px;
+    background-color: #e9edf0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.product-card > span {
+    display: block;
+    color: #a77b35;
+    margin-top: 15px;
+}
+
+.product-card h3 {
+    color: #172b3a;
+}
+
+.product-card p {
+    color: #596875;
+    line-height: 1.5;
+}
+
+
+/* Footer */
+
+.footer {
+    width: 100%;
+    padding: 45px 5% 20px;
+    background-color: #172b3a;
+    color: white;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-about {
+    width: 30%;
+    padding-right: 20px;
+}
+
+.footer-about h2 span {
+    color: #e5b96c;
+}
+
+.footer-about p {
+    color: #cbd3da;
+    line-height: 1.6;
+}
+
+.footer-links {
+    width: 23%;
+}
+
+.footer-links h3 {
+    color: #e5b96c;
+}
+
+.footer-links span {
+    display: block;
+    color: #dce3e8;
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #596875;
+    margin-top: 30px;
+    padding-top: 15px;
+    color: #cbd3da;
+    display: flex;
+}
+
+
+/* BONUS: Hover Effects */
+
+/* Navbar Links */
+
+.navbar nav a:hover {
+    color: #e5b96c;
+    transition: 0.3s;
+}
+
+/* Buttons */
+
+.nav-btn:hover,
+.primary-btn:hover {
+    background-color: #c99b4e;
+    color: #172b3a;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background-color: #e5b96c;
+    transition: 0.3s;
+}
+
+/* Feature Cards */
+
+.feature-card:hover {
+    background-color: #e9edf0;
+    border: 1px solid #e5b96c;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Review Cards */
+
+.review-card:hover {
+    border: 1px solid #e5b96c;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Product Cards */
+
+.product-card:hover {
+    border: 1px solid #e5b96c;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.product-card img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Footer Text */
+
+.footer-links span:hover {
+    color: #e5b96c;
+    transition: 0.3s;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .feature-card,
+    .product-card {
+        width: 47%;
+    }
+
+    .footer-about,
+    .footer-links {
+        width: 47%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        display: block;
+    }
+
+    .logo {
+        width: 100%;
+    }
+
+    .navbar nav {
+        width: 100%;
+        margin: 20px 0;
+        flex-wrap: wrap;
+    }
+
+    .navbar nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        display: block;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .feature-card,
+    .review-card,
+    .product-card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .footer-about,
+    .footer-links {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .footer-bottom {
+        display: block;
+    }
+}
